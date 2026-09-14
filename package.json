@@ -1,5 +1,5 @@
 {
-  "name": "contextify-cli",
+  "name": "contextcraft-cli",
   "version": "1.0.0",
   "description": "",
   "main": "dist/index.js",
@@ -15,7 +15,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "module",
   "bugs": {
     "url": "https://github.com/Odinaka-123/contextify-cli/issues"
@@ -34,9 +34,6 @@
     "typescript": "5.9.3"
   },
   "bin": {
-    "contextify": "dist/index.js"
-  },
-  "compilerOptions": {
-    "newLine": "lf"
+    "contextcraft": "dist/index.js"
   }
 }

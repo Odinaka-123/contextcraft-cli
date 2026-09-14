@@ -123,7 +123,7 @@ function formatBytes(bytes: number): string {
 async function main() {
   const program = new Command();
   program
-    .name("contextify")
+    .name("contextcraft")
     .description("Scan a codebase and produce a single file for pasting into an AI's context window.")
     .argument("[path]", "Path to the project to scan", ".")
     .option("-o, --output <name>", "Output file base name (no extension)", "context")
