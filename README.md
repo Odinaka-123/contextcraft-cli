@@ -5,7 +5,7 @@ Scan a codebase and produce a single Markdown/text file â€” with a token count â
 ## Install (local dev)
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Odinaka-123/contextcraft-cli.git
 cd contextcraft-cli
 npm install
 npm run build

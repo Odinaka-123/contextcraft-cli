@@ -1,7 +1,7 @@
 {
   "name": "contextcraft-cli",
-  "version": "1.0.2",
-  "description": "",
+  "version": "1.0.1",
+  "description": "Turn a codebase into a single AI-ready Markdown or text file, with a token count",
   "main": "dist/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -13,8 +13,8 @@
     "type": "git",
     "url": "git+https://github.com/Odinaka-123/contextcraft-cli.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["cli", "ai", "llm", "context", "codebase", "tokens"],
+  "author": "Odinaka-123",
   "license": "MIT",
   "type": "module",
   "bugs": {
