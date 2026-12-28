@@ -1,4 +1,4 @@
-# contextify-cli
+# contextcraft-cli
 
 Scan a codebase and produce a single Markdown/text file — with a token count — ready to paste into an AI so it instantly understands your whole project structure.
 
@@ -6,10 +6,10 @@ Scan a codebase and produce a single Markdown/text file — with a token count �
 
 ```bash
 git clone <your-repo-url>
-cd contextify-cli
+cd contextcraft-cli
 npm install
 npm run build
-npm link   # makes the `contextify` command available globally
+npm link   # makes the `contextcraft` command available globally
 ```
 
 **Windows / Git Bash note:** make sure `typescript` is pinned to a stable release in `package.json` (e.g. `"typescript": "5.9.3"`, no `^`). An unpinned install can resolve to the in-progress TypeScript 7.x preview, which handles ESM/shebang output differently and will break the compiled CLI.
@@ -18,34 +18,34 @@ npm link   # makes the `contextify` command available globally
 
 ```bash
 # Scan the current directory, output context.md (compact mode is on by default)
-contextify
+contextcraft
 
 # Scan a specific project
-contextify ../my-other-project
+contextcraft ../my-other-project
 
 # Output both .md and .txt
-contextify --format both
+contextcraft --format both
 
 # Custom output name
-contextify -o my-context
+contextcraft -o my-context
 
 # Only include specific files
-contextify --include "src/**/*.ts"
+contextcraft --include "src/**/*.ts"
 
 # Exclude extra paths beyond the built-in defaults
-contextify --exclude "**/tests/**,**/*.spec.ts"
+contextcraft --exclude "**/tests/**,**/*.spec.ts"
 
 # Change the max file size before a file is skipped (default 100kb)
-contextify --max-file-size 500kb
+contextcraft --max-file-size 500kb
 
 # Ignore .gitignore rules
-contextify --no-gitignore
+contextcraft --no-gitignore
 
 # Keep full original code, comments and all
-contextify --no-compact
+contextcraft --no-compact
 
 # Drastically shrink tokens: signatures only, bodies collapsed to '...'
-contextify --skeleton
+contextcraft --skeleton
 ```
 
 ## What it does
@@ -62,7 +62,7 @@ contextify --skeleton
 
 ## Compression modes
 
-Pasting an entire codebase into an AI chat can burn through a huge chunk of its context window. There's no real way to shrink that with binary compression — an AI reads plain text tokens, not gzip, so making the *bytes* smaller (e.g. base64-encoding compressed data) usually makes the *token count* worse, not better. The only thing that reliably helps is making the actual text shorter while keeping it meaningful. `contextify` gives you two levels of that:
+Pasting an entire codebase into an AI chat can burn through a huge chunk of its context window. There's no real way to shrink that with binary compression — an AI reads plain text tokens, not gzip, so making the *bytes* smaller (e.g. base64-encoding compressed data) usually makes the *token count* worse, not better. The only thing that reliably helps is making the actual text shorter while keeping it meaningful. `contextcraft` gives you two levels of that:
 
 ### `--compact` (default: on)
 
